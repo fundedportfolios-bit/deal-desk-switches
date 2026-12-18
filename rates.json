@@ -1,5 +1,4 @@
-{"version":1,"source":"U.S. Treasury, Daily Treasury Par Yield Curve Rates, 10-year (home.treasury.gov, daily_treasury_yield_curve)","checkedAt":"2026-12-17T16:48:29Z","tenYear":[["2025-12-16",4.15],
-["2025-12-17",4.16],
+{"version":1,"source":"U.S. Treasury, Daily Treasury Par Yield Curve Rates, 10-year (home.treasury.gov, daily_treasury_yield_curve)","checkedAt":"2026-12-18T02:35:56Z","tenYear":[["2025-12-17",4.16],
 ["2025-12-18",4.12],
 ["2025-12-19",4.16],
 ["2025-12-22",4.17],
@@ -248,4 +247,5 @@
 ["2026-12-11",4.88],
 ["2026-12-14",4.86],
 ["2026-12-15",4.84],
-["2026-12-16",4.9]]}
+["2026-12-16",4.9],
+["2026-12-17",4.99]]}
